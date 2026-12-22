@@ -5,15 +5,3 @@
 ###
 
 <p align="left">💻 Graduado em Sistemas de Informação | Entusiasta em Desenvolvimento de Software e Qualidade 🚀<br><br>
-
-###
-
-<h2 align="left">Estatisticas</h2>
-
-###
-
-<div align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AllisonBoita&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
-
-###
